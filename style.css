@@ -1,0 +1,336 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap")
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins", serif;
+}
+body{
+    background-color: #222831;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    padding: 0 0.5rem;
+    max-width: 1200px;
+}
+.navigation ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+.navigation a{
+    text-decoration: none;
+    color: white;
+}
+
+.navigation a:hover {
+    color: lightgreen;
+}
+hr{
+    opacity: 50%;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem;
+    max-width: 1200px;
+}
+.arrow{
+    position: absolute;
+    transform: translateX(-50.5rem) translateY(1.5rem);
+}
+.herosub{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.name{
+    font-size: 3rem;
+    color: cornflowerblue;
+}
+.title {
+    font-size: 4rem;
+    color: aqua;
+}
+.heroBtns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.hireMe{
+    background-color: #00abd5;
+    color: wheat;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem  1.5rem;
+    text-shadow: 0px 4px 4px rgba (0,0,0,0.5);
+}
+.mass{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    color: beige;
+    text-align: center;
+    border: 2px solid #222831;
+    padding: 15PX;
+    border-radius: 12PX;
+    max-width: 400PX;
+    background-color:darkblue;
+    text-align: center;
+    
+}
+.p11{
+    font-size: xx-large;
+    text-align: center;
+    color: beige;
+    line-height: 2;
+}
+.p12{
+    background-color: olivedrab;
+}
+.P111{
+    font-size: xx-large;
+    text-align: center;
+    color: blanchedalmond;
+    font-family: initial;
+}
+.a img{
+border: 12px;
+transition: transform 0.3s;
+}
+.a img:hover{
+    transform: scale(1.05);
+}
+
+.h21{
+    background-color: brown;
+    text-align: center;
+    color: beige;
+}
+.OL1{
+    text-align: right;
+    color: blanchedalmond;
+    font-size:larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.h22{
+    background-color: red;
+    text-align: center;
+    color: beige;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.ul1{
+    text-align: right;
+    color: bisque;
+    font-size: larger;
+}
+table{
+    width: 80%;
+    border-collapse: collapse;
+    border: 2px solid #0b74db;
+}
+th, td{
+    border: 1px solid #0b74db;
+    padding: 10px;
+    text-align: center;
+}
+th{
+    background-color: #e6f0ff;
+}
+td{
+    color: beige;
+    background-color: darkolivegreen;
+}
+.c1{
+    font-size: x-large;
+    color:beige;
+    background-color: darkolivegreen;
+
+}
+.body2{
+    background-image: url(assem/ali/img2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    margin: 0%;
+}
+.body-page3{
+    background-color: black;
+}
+form {
+    width: 50%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255,0.8);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+textarea,
+select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+input[type="submit"]{
+    background-color: #0b74db;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+}
+input[type="submit"]:hover{
+    background-color: #84a8f;
+}
+video{
+    border-radius: 12px
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.center-video {
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%,-50%);
+    border-radius: 12px
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.center-audio {
+    display: block;
+    margin: 50px auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.bottom-buttun {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0b74db;
+    color: white;
+    padding: 10px 20px ;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    z-index: 1000;
+}
+.bottom-buttun:hover{
+    background-color: #84a;
+}
+.bt1 {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0b74db;
+    color: white;
+    padding: 10px 20px ;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    z-index: 1000;
+}
+.bt1{
+    background-color: #84a;
+}
+.b2 {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0b74db;
+    color: white;
+    padding: 10px 20px ;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    z-index: 1000;
+}
+.b2{
+    background-color: #84a;
+}
+.h2c{
+    text-align: center;
+    color: beige;
+}
+p{
+    text-align: center;
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+a{
+    color: beige;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover {
+    text-decoration: underline;
+}
+.about1{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.9;
+    font-size: 22px;
+    color: beige;
+    padding: 40px;
+    background-color: darkolivegreen;
+}
+.as{
+    display: inline-block;
+    padding: 12px 25px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+.as:hover{
+    background: #555;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
